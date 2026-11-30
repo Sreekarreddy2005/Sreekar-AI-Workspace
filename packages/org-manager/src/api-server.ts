@@ -2759,16 +2759,16 @@ export class APIServer {
       id: ownerId,
       orgId,
       name: 'Admin',
-      email: 'admin@markus.local',
+      email: 'admin@sreekar.local',
       role: 'owner',
       passwordHash: hash,
     });
     if (generated) {
-      log.warn('Created admin user (admin@markus.local) with a randomly generated initial password.');
+      log.warn('Created admin user (admin@sreekar.local) with a randomly generated initial password.');
       log.warn(`Initial admin password: ${adminPassword}`);
       log.warn(`(also saved to ${initialAdminPasswordFile()}, mode 0600 — complete onboarding to set your own credentials)`);
     } else {
-      log.info('Created admin user (admin@markus.local)', { userId: ownerId });
+      log.info('Created admin user (admin@sreekar.local)', { userId: ownerId });
     }
     return ownerId;
   }
@@ -3847,7 +3847,7 @@ export class APIServer {
       }
       const allUsers = await this.storage.userRepo.listByOrg('default');
       const realUsers = allUsers.filter((u: any) =>
-        (u.passwordHash || u.hubUserId) && u.email !== 'admin@markus.local'
+        (u.passwordHash || u.hubUserId) && u.email !== 'admin@sreekar.local'
       );
       const hasOwner = realUsers.some((u: any) => u.role === 'owner');
       const hasMultipleUsers = realUsers.length > 1;
@@ -3867,7 +3867,7 @@ export class APIServer {
       }
       // Only allow when system is not yet initialized
       const allUsers = await this.storage.userRepo.listByOrg('default');
-      const hasRealUsers = allUsers.some((u: any) => u.passwordHash && u.email !== 'admin@markus.local');
+      const hasRealUsers = allUsers.some((u: any) => u.passwordHash && u.email !== 'admin@sreekar.local');
       if (hasRealUsers) {
         this.json(res, 403, { error: 'System already initialized' });
         return;
@@ -3886,7 +3886,7 @@ export class APIServer {
       }
       const hash = await hashPassword(password);
       // Check if there's an unclaimed placeholder admin to adopt
-      const placeholder = allUsers.find((u: any) => u.role === 'owner' && u.email === 'admin@markus.local');
+      const placeholder = allUsers.find((u: any) => u.role === 'owner' && u.email === 'admin@sreekar.local');
       let userId: string;
       if (placeholder) {
         userId = placeholder.id as string;
@@ -3930,7 +3930,7 @@ export class APIServer {
       if (!userRow && this.storage) {
         const allUsers = await this.storage.userRepo.listByOrg('default');
         const unclaimedOwner = allUsers.find((u: any) =>
-          u.role === 'owner' && !u.lastLoginAt && u.email === 'admin@markus.local'
+          u.role === 'owner' && !u.lastLoginAt && u.email === 'admin@sreekar.local'
         );
         if (unclaimedOwner && unclaimedOwner.passwordHash) {
           const ownerPasswordValid = await verifyPassword(password, unclaimedOwner.passwordHash);
@@ -4049,9 +4049,9 @@ export class APIServer {
       if (!userRow) {
         // Check if there's an unclaimed placeholder admin to adopt
         const allUsers = await this.storage.userRepo.listByOrg('default');
-        const placeholder = allUsers.find((u: any) => u.role === 'owner' && u.email === 'admin@markus.local');
+        const placeholder = allUsers.find((u: any) => u.role === 'owner' && u.email === 'admin@sreekar.local');
         const hasRealOwner = allUsers.some((u: any) =>
-          u.role === 'owner' && (u.passwordHash || u.hubUserId) && u.email !== 'admin@markus.local'
+          u.role === 'owner' && (u.passwordHash || u.hubUserId) && u.email !== 'admin@sreekar.local'
         );
 
         if (placeholder && !hasRealOwner) {
@@ -4073,7 +4073,7 @@ export class APIServer {
         } else {
           // There's already an owner — try to adopt if single-user instance.
           const realOwners = allUsers.filter((u: any) =>
-            u.role === 'owner' && (u.passwordHash || u.hubUserId) && u.email !== 'admin@markus.local'
+            u.role === 'owner' && (u.passwordHash || u.hubUserId) && u.email !== 'admin@sreekar.local'
           );
           if (realOwners.length === 1 && !realOwners[0].hubUserId) {
             // Single-user instance with one owner that has no Hub binding — adopt them

@@ -96,7 +96,7 @@ Ports and the default LLM provider/model are **not** environment variables. They
 ## First Login
 
 Initial credentials (before onboarding):
-- Email: `admin@markus.local`
+- Email: `admin@sreekar.local`
 - Password: **randomly generated on first run** and printed once to the server console,
   also saved to `~/.markus/initial-admin-password` (mode 0600). Set `ADMIN_PASSWORD`
   in your `.env` or `markus.json` to choose it yourself.

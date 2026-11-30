@@ -185,12 +185,12 @@ describe('APIServer targeted route coverage', () => {
       expect([200, 401]).toContain(res.status);
     });
 
-    it('POST /api/auth/login adopts unclaimed admin@markus.local owner and replaces Admin name', async () => {
+    it('POST /api/auth/login adopts unclaimed admin@sreekar.local owner and replaces Admin name', async () => {
       await ctx.storage.userRepo.upsert({
         id: 'placeholder-owner',
         orgId: 'default',
         name: 'Admin',
-        email: 'admin@markus.local',
+        email: 'admin@sreekar.local',
         role: 'owner',
         passwordHash: TEST_PASSWORD_HASH,
       });
