@@ -17,13 +17,13 @@ interface HubLoginProps {
 }
 
 const LEGAL_CONSENT_KEY = 'markus:legal-consent';
-const LEGAL_BASE_URL = 'https://markus.global';
+const LEGAL_BASE_URL = 'https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace';
 
 export function Login({ onLogin, hasOwner }: HubLoginProps) {
   const { t, i18n } = useTranslation('auth');
   const [loading, setLoading] = useState<string | null>(null);
   const [error, setError] = useState('');
-  const [showLocalLogin, setShowLocalLogin] = useState(false);
+  const [showLocalLogin, setShowLocalLogin] = useState(true);
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -169,7 +169,6 @@ export function Login({ onLogin, hasOwner }: HubLoginProps) {
   const handleLocalLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim() || !password) return;
-    if (!ensureConsent()) return;
     setError('');
     setLoading('local');
     try {
@@ -309,18 +308,11 @@ export function Login({ onLogin, hasOwner }: HubLoginProps) {
                   {loading === 'local' ? t('login.signingIn') : t('login.signIn')}
                 </button>
               </form>
-
-              <div className="text-center">
-                <button onClick={() => { setShowLocalLogin(false); setError(''); }} className="text-xs text-fg-tertiary hover:text-fg-secondary transition-colors">
-                  {t('login.backToHub')}
-                </button>
-              </div>
             </div>
           )}
         </div>
 
-        {/* Consent — sits below the card so the sign-in actions stay the focus.
-            Clicking any button validates consent via ensureConsent(). */}
+        {!showLocalLogin && (
         <label
           onAnimationEnd={() => setShakeConsent(false)}
           className={`mt-5 flex items-start justify-center gap-2 text-[11px] leading-relaxed cursor-pointer select-none px-2 transition-colors ${shakeConsent ? 'animate-shake text-fg-primary font-medium' : 'text-fg-tertiary'}`}
@@ -338,6 +330,7 @@ export function Login({ onLogin, hasOwner }: HubLoginProps) {
             <a href={legalHref('/privacy')} target="_blank" rel="noopener noreferrer" className="text-brand-500 hover:text-brand-400 underline">{t('login.privacyLink')}</a>
           </span>
         </label>
+        )}
       </div>
 
       {/* Footer */}
