@@ -1,6 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import type { EmbeddedBrowserHost } from '../src/tools/embedded-browser-host.js';
-import { getBridgeToolDescriptors } from '../src/tools/markus-browser-mcp.js';
+import { getBridgeToolDescriptors } from '../src/tools/sreekar-browser-mcp.js';
 
 /**
  * Simulates AgentManager's call-time backend selection for chrome-devtools tools.

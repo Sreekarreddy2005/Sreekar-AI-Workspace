@@ -82,7 +82,7 @@ export function NamedIcon({ name, size = 24, className = '' }: { name: string; s
 const SKILL_ICON_BY_NAME: Record<string, string> = {
   'coding-tools': 'terminal',
   markitdown: 'file-text',
-  'markus-admin-cli': 'terminal',
+  'sreekar-admin-cli': 'terminal',
   codex: 'code',
 
   'team-building': 'users',
@@ -90,7 +90,7 @@ const SKILL_ICON_BY_NAME: Record<string, string> = {
   'skill-building': 'wrench',
   'workflow-building': 'layers',
   'chrome-devtools': 'globe',
-  'markus-hub-connector': 'link',
+  'sreekar-hub-connector': 'link',
   'cursor-agent': 'bot',
   'agent-building': 'bot',
   'feishu-interaction': 'message-square',

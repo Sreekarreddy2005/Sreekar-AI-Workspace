@@ -7,7 +7,7 @@ import {
   stripMarkusNamespace,
   normalizeMarkusHubOrigin,
   parseRetryAfterMs,
-} from '../src/llm/markus-provider.js';
+} from '../src/llm/sreekar-provider.js';
 import {
   defaultVoiceForModel,
   parseOpenRouterAffordableTokens,

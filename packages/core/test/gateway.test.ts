@@ -7,7 +7,7 @@ import type {
   TeamBridge,
   ProjectBridge,
 } from '../src/gateway/sync-handler.js';
-import { generateHandbook } from '../src/gateway/markus-handbook.js';
+import { generateHandbook } from '../src/gateway/sreekar-handbook.js';
 
 function makeMocks() {
   const tasks: TaskBridge = {

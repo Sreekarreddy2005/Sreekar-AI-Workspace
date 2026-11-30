@@ -9,9 +9,9 @@
 import { existsSync } from 'node:fs';
 import { createLogger } from '@markus/shared';
 import type { AgentToolHandler } from '../agent.js';
-import type { MarkusBrowserBridge } from './markus-browser-bridge.js';
+import type { MarkusBrowserBridge } from './sreekar-browser-bridge.js';
 import type { BrowserSessionManager } from './browser-session.js';
-import { getBridgeToolDescriptors } from './markus-browser-mcp.js';
+import { getBridgeToolDescriptors } from './sreekar-browser-mcp.js';
 
 const log = createLogger('browser-test');
 

@@ -97,14 +97,14 @@ nsis:
   # No elevate helper binary — avoids extra processes that confuse "app running" checks
   # and is unnecessary when allowElevation is false.
   packElevateHelper: false
-  # Stock keepShortcuts can still skip recreation on upgrades; markus-installer.nsh
+  # Stock keepShortcuts can still skip recreation on upgrades; sreekar-installer.nsh
   # always recreates Desktop/Start Menu .lnk after a verified extract.
   createDesktopShortcut: always
   createStartMenuShortcut: true
   shortcutName: Markus
   # Must NOT be named installer.nsh (reserved by electron-builder).
   # (menuCategory must stay unset — YAML false becomes MENU_FILENAME=false.)
-  include: markus-installer.nsh
+  include: sreekar-installer.nsh
 
 linux:
   executableName: markus

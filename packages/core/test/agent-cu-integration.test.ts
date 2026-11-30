@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { Agent } from '../src/agent.js';
 import { LLMRouter } from '../src/llm/router.js';
-import { MarkusProvider } from '../src/llm/markus-provider.js';
+import { MarkusProvider } from '../src/llm/sreekar-provider.js';
 import type { RoleTemplate } from '@markus/shared';
 
 let tempDir: string;

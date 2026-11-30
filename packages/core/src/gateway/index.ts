@@ -1,4 +1,4 @@
-export { generateHandbook, type HandbookContext, type HandbookColleague, type HandbookProject } from './markus-handbook.js';
+export { generateHandbook, type HandbookContext, type HandbookColleague, type HandbookProject } from './sreekar-handbook.js';
 export {
   GatewaySyncHandler,
   type SyncRequest,

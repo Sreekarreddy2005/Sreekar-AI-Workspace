@@ -98,8 +98,8 @@ import {
   type SkillWarnings,
 } from './skill-warnings.js';
 import { clickChromeAllowDialog } from './tools/chrome-dialog-clicker.js';
-import { MarkusBrowserBridge } from './tools/markus-browser-bridge.js';
-import { createBridgeToolHandlers, getBridgeToolDescriptors } from './tools/markus-browser-mcp.js';
+import { MarkusBrowserBridge } from './tools/sreekar-browser-bridge.js';
+import { createBridgeToolHandlers, getBridgeToolDescriptors } from './tools/sreekar-browser-mcp.js';
 import type { EmbeddedBrowserHost } from './tools/embedded-browser-host.js';
 import type { EmbeddedTerminalHost } from './tools/embedded-terminal-host.js';
 import {

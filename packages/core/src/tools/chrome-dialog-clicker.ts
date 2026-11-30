@@ -11,10 +11,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const SCRIPTS_DIR = [
-  resolve(__dirname, '../../../../scripts/markus-chrome-allow'),  // monorepo dev
-  resolve(__dirname, 'scripts', 'markus-chrome-allow'),           // Electron bundle
-  markusPath('scripts', 'markus-chrome-allow'),   // user-installed
-].find(d => existsSync(d)) ?? resolve(__dirname, '../../../../scripts/markus-chrome-allow');
+  resolve(__dirname, '../../../../scripts/sreekar-chrome-allow'),  // monorepo dev
+  resolve(__dirname, 'scripts', 'sreekar-chrome-allow'),           // Electron bundle
+  markusPath('scripts', 'sreekar-chrome-allow'),   // user-installed
+].find(d => existsSync(d)) ?? resolve(__dirname, '../../../../scripts/sreekar-chrome-allow');
 
 export interface AutoClickCheckResult {
   platform: 'darwin' | 'win32' | 'linux' | string;
@@ -47,7 +47,7 @@ export async function checkAutoClickStatus(): Promise<AutoClickCheckResult> {
   };
 
   if (os === 'darwin') {
-    const bin = resolve(SCRIPTS_DIR, 'markus-chrome-allow');
+    const bin = resolve(SCRIPTS_DIR, 'sreekar-chrome-allow');
     base.binaryAvailable = existsSync(bin);
     if (!base.binaryAvailable) return base;
     try {
@@ -60,7 +60,7 @@ export async function checkAutoClickStatus(): Promise<AutoClickCheckResult> {
   }
 
   if (os === 'win32') {
-    const script = resolve(SCRIPTS_DIR, 'markus-chrome-allow.ps1');
+    const script = resolve(SCRIPTS_DIR, 'sreekar-chrome-allow.ps1');
     base.binaryAvailable = existsSync(script);
     if (!base.binaryAvailable) return base;
     try {
@@ -85,7 +85,7 @@ export async function checkAutoClickStatus(): Promise<AutoClickCheckResult> {
 export async function openAccessibilitySettings(): Promise<boolean> {
   const os = platform();
   if (os === 'darwin') {
-    const bin = resolve(SCRIPTS_DIR, 'markus-chrome-allow');
+    const bin = resolve(SCRIPTS_DIR, 'sreekar-chrome-allow');
     if (!existsSync(bin)) return false;
     try {
       await runHelperRaw(bin, ['--open-accessibility'], 3);
@@ -282,11 +282,11 @@ export async function clickChromeAllowDialog(timeoutSec = 5): Promise<boolean> {
   const os = platform();
 
   if (os === 'darwin') {
-    const bin = resolve(SCRIPTS_DIR, 'markus-chrome-allow');
+    const bin = resolve(SCRIPTS_DIR, 'sreekar-chrome-allow');
     return runHelper(bin, ['--timeout', String(timeoutSec)], timeoutSec);
   }
   if (os === 'win32') {
-    const script = resolve(SCRIPTS_DIR, 'markus-chrome-allow.ps1');
+    const script = resolve(SCRIPTS_DIR, 'sreekar-chrome-allow.ps1');
     return runHelper(
       'powershell',
       ['-ExecutionPolicy', 'Bypass', '-File', script, '-Timeout', String(timeoutSec)],

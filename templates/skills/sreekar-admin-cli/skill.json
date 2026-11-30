@@ -1,6 +1,6 @@
 {
   "type": "skill",
-  "name": "markus-admin-cli",
+  "name": "sreekar-admin-cli",
   "displayName": "Markus Admin CLI",
   "version": "1.0.0",
   "description": "System administration via markus CLI — system controls, audit, users, settings, gateway.",

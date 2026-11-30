@@ -10,7 +10,7 @@ import { FireworksProvider } from './fireworks.js';
 import { CodexResponsesProvider } from './openai-codex.js';
 import { GoogleProvider } from './google.js';
 import { OllamaProvider } from './ollama.js';
-import { MarkusProvider, clearMarkusModelListCache } from './markus-provider.js';
+import { MarkusProvider, clearMarkusModelListCache } from './sreekar-provider.js';
 import { findCatalogEntry } from './router-catalog-match.js';
 import { isObsoleteMarkusModel } from './hub-recommended-routing.js';
 import { discoverProviderModels, PROVIDER_DEFAULT_BASE_URLS } from './model-discovery.js';

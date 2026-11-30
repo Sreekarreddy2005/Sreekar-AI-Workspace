@@ -1,6 +1,6 @@
 {
   "type": "skill",
-  "name": "markus-hub-connector",
+  "name": "sreekar-hub-connector",
   "displayName": "Markus Hub Connector",
   "version": "1.0.0",
   "description": "Search, download, and publish agents/teams/skills on Markus Hub community marketplace",

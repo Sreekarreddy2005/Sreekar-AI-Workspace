@@ -1,5 +1,5 @@
 ---
-name: markus-admin-cli
+name: sreekar-admin-cli
 description: System administration via markus CLI — system status, emergency stop, version, and updates.
 ---
 

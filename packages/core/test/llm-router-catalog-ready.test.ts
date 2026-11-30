@@ -13,8 +13,8 @@
  */
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { LLMRouter } from '../src/llm/router.js';
-import { MarkusProvider, clearMarkusModelListCache } from '../src/llm/markus-provider.js';
-import type { MarkusModelInfo } from '../src/llm/markus-provider.js';
+import { MarkusProvider, clearMarkusModelListCache } from '../src/llm/sreekar-provider.js';
+import type { MarkusModelInfo } from '../src/llm/sreekar-provider.js';
 
 const FALLBACK_CONTEXT_WINDOW = 32_768; // DEFAULT_CONTEXT_WINDOW_FALLBACK (P1-7: conservative, was 1M)
 const PROVIDER_MODEL = 'deepseek/deepseek-v4-flash';

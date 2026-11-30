@@ -25,7 +25,7 @@
     "urlField": "integrations.markus.url",
     "llmProvidersField": "models.providers",
     "skillDir": "~/.openclaw/skills",
-    "skillTemplateName": "openclaw-markus-skill"
+    "skillTemplateName": "openclaw-sreekar-skill"
   },
   "defaultCapabilities": ["code", "review", "test", "debug", "documentation"],
   "defaultAgentName": "OpenClaw Agent"

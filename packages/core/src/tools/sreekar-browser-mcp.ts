@@ -10,7 +10,7 @@
  */
 
 import { createLogger } from '@markus/shared';
-import type { MarkusBrowserBridge } from './markus-browser-bridge.js';
+import type { MarkusBrowserBridge } from './sreekar-browser-bridge.js';
 import type { MCPToolDescriptor } from './mcp-client.js';
 import type { AgentToolHandler } from '../agent.js';
 

@@ -1,5 +1,5 @@
 ---
-name: markus-hub-connector
+name: sreekar-hub-connector
 description: Search, download, and publish agents/teams/skills on Markus Hub
 ---
 

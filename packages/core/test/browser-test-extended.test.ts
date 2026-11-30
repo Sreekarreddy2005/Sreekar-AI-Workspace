@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { runQuickBrowserTest } from '../src/tools/browser-test.js';
 import { BrowserSessionManager } from '../src/tools/browser-session.js';
-import type { MarkusBrowserBridge } from '../src/tools/markus-browser-bridge.js';
+import type { MarkusBrowserBridge } from '../src/tools/sreekar-browser-bridge.js';
 
 describe('browser-test extended', () => {
   it('returns early when bridge is not connected', async () => {

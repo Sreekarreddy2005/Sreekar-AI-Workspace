@@ -1,0 +1,26 @@
+{
+  "org": {
+    "id": "default",
+    "name": "Sreekar Workspace"
+  },
+  "llm": {
+    "defaultProvider": "openai",
+    "defaultModel": "qwen.qwen3-next-80b-a3b",
+    "providers": {
+      "openai": {
+        "apiKey": "sk-local-litellm",
+        "baseUrl": "http://localhost:4000/v1",
+        "model": "qwen.qwen3-next-80b-a3b"
+      }
+    },
+    "timeoutMs": 90000
+  },
+  "server": {
+    "apiPort": 8056,
+    "webPort": 8057
+  },
+  "security": {
+    "adminPassword": "",
+    "gatewaySecret": ""
+  }
+}

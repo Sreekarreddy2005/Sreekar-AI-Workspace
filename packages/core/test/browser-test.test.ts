@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { runQuickBrowserTest, runChaosBrowserTest } from '../src/tools/browser-test.js';
 import { BrowserSessionManager } from '../src/tools/browser-session.js';
-import type { MarkusBrowserBridge } from '../src/tools/markus-browser-bridge.js';
+import type { MarkusBrowserBridge } from '../src/tools/sreekar-browser-bridge.js';
 
 interface MockPage {
   id: number;

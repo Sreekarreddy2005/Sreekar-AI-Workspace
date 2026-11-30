@@ -1,6 +1,6 @@
 import type { ModelDefinition } from '@markus/shared';
 import { ModelCatalogService } from './model-catalog.js';
-import { stripMarkusNamespace } from './markus-provider.js';
+import { stripMarkusNamespace } from './sreekar-provider.js';
 
 /**
  * Catalog lookup sources for a provider. `builtin` is the static built-in

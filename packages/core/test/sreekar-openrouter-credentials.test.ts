@@ -8,7 +8,7 @@ import {
   markusCatalogUrlFromHub,
   applyHubRecommendedRouting,
 } from '../src/llm/hub-recommended-routing.js';
-import { resolveMarkusRoute } from '../src/llm/markus-provider.js';
+import { resolveMarkusRoute } from '../src/llm/sreekar-provider.js';
 
 /** Persist Markus Provider config with OpenRouter fields only. */
 function persistOpenRouterOnly(
