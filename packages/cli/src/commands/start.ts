@@ -463,7 +463,7 @@ export function applyPersistedPlatformBindings(opts: ApplyBindingsOptions): numb
 export function registerStartCommand(program: Command) {
   program
     .command('start')
-    .description('Start the Markus server (auto-initializes on first run)')
+    .description('Start the Sreekar Reddy Pindi server (auto-initializes on first run)')
     .option('--setup', 'Force re-run the interactive setup wizard before starting')
     .action(async (opts) => {
       const globalOpts = program.optsWithGlobals();
@@ -993,7 +993,7 @@ async function startServerCore(
   progress?.complete(0, 'markus CLI initialised');
   onProgress?.('boot', 'markus initialised');
 
-  startupSection('Markus 启动');
+  startupSection('Sreekar Reddy Pindi Startup');
   startupLog('INFO', `日志文件: ${logPath}`);
 
   // ── Startup phase timing (DIAGNOSTICS ONLY — no behaviour change) ───────────

@@ -160,10 +160,10 @@
     "addToConversation": "Añadir a la conversación"
   },
   "share": {
-    "title": "Compartir a Markus Hub",
-    "needHubLogin": "Necesitas iniciar sesión en tu cuenta de Markus Hub para compartir esta entregable.",
+    "title": "Compartir a Sreekar Reddy Pindi",
+    "needHubLogin": "Necesitas iniciar sesión en tu cuenta de Sreekar Reddy Pindi para compartir esta entregable.",
     "loggingIn": "Inscripción de apertura…",
-    "loginHub": "Inicie sesión en Markus Hub",
+    "loginHub": "Inicie sesión en Sreekar Reddy Pindi",
     "loginHint": "Desbloquear un solo clic público / compartir enlaces para sus entregables.",
     "visibility": "Visibilidad",
     "public": "Público (visible para todos + motores de búsqueda)",
@@ -193,7 +193,7 @@
     "hubRequestFailed": "La solicitud al Hub falló (HTTP {{status}}): {{message}}",
     "formatUnsupported": "Solo se puede compartir en formato {{formats}}",
     "rejectedFallback": "Se rechazó la publicación",
-    "notLoggedIntoHub": "Inicia sesión en tu cuenta de Markus Hub para compartir entregables."
+    "notLoggedIntoHub": "Inicia sesión en tu cuenta de Sreekar Reddy Pindi para compartir entregables."
   },
   "time": {
     "justNow": "ahora",

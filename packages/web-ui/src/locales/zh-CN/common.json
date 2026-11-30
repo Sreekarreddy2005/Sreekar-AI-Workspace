@@ -233,7 +233,7 @@
   "browserHistoryClear": "清除全部历史记录",
   "browserHistoryKeyboardHint": "↑↓ 或 Ctrl+N/P 选择 · Enter 打开",
   "signOutConfirmTitle": "确认登出？",
-  "signOutConfirmMessage": "登出后需要重新登录才能继续使用 Markus。",
+  "signOutConfirmMessage": "登出后需要重新登录才能继续使用 Sreekar Reddy Pindi。",
   "confirmDelete": "确认删除",
   "userPlaceholder": "用户",
   "profile": {
@@ -616,25 +616,25 @@
     "goToSettings": "前往配置"
   },
   "lanNotice": {
-    "message": "已对局域网开放（{{host}}），同一网络内的其他设备可访问 Markus（需要登录）。",
+    "message": "已对局域网开放（{{host}}），同一网络内的其他设备可访问 Sreekar Reddy Pindi（需要登录）。",
     "goToSettings": "网络设置"
   },
   "license": {
     "upgradeLicense": "升级"
   },
   "credits": {
-    "notificationTitle": "Markus Cloud AI 积分已用完",
+    "notificationTitle": "Sreekar Reddy Pindi Cloud AI 积分已用完",
     "notificationBody": "您的积分已耗尽，AI 服务暂时不可用。请前往设置页面充值或升级订阅计划。",
-    "dialogTitle": "Markus Cloud AI 积分已用完",
-    "dialogDesc": "您的 Markus Cloud AI 积分已耗尽。您可以充值积分，或配置其他模型 Provider 继续使用。",
+    "dialogTitle": "Sreekar Reddy Pindi Cloud AI 积分已用完",
+    "dialogDesc": "您的 Sreekar Reddy Pindi Cloud AI 积分已耗尽。您可以充值积分，或配置其他模型 Provider 继续使用。",
     "configureModels": "配置模型",
     "topUp": "去充值",
     "dontRemind": "不再提醒"
   },
   "templateUpdates": {
     "notificationTitle": "内置技能有可用更新",
-    "notificationBody_one": "有 {{count}} 个已安装技能可随本次 Markus 版本更新。请打开商店 → 已安装 进行更新。",
-    "notificationBody_other": "有 {{count}} 个已安装技能可随本次 Markus 版本更新。请打开商店 → 已安装 进行更新。",
+    "notificationBody_one": "有 {{count}} 个已安装技能可随本次 Sreekar Reddy Pindi 版本更新。请打开商店 → 已安装 进行更新。",
+    "notificationBody_other": "有 {{count}} 个已安装技能可随本次 Sreekar Reddy Pindi 版本更新。请打开商店 → 已安装 进行更新。",
     "actionHint": "查看更新"
   },
   "shortcuts": {
@@ -692,8 +692,8 @@
   "addDeliverableToChat": "将产出物加入对话",
   "addedToChat": "已加入对话",
   "terminal": {
-    "desktopOnlyTitle": "内置终端仅在 Markus 桌面版可用",
-    "desktopOnlyDesc": "你当前使用的是网页版（浏览器访问）。若想在应用内直接使用终端，请下载并打开 Markus 桌面版。",
+    "desktopOnlyTitle": "内置终端仅在 Sreekar Reddy Pindi 桌面版可用",
+    "desktopOnlyDesc": "你当前使用的是网页版（浏览器访问）。若想在应用内直接使用终端，请下载并打开 Sreekar Reddy Pindi 桌面版。",
     "createFailedTitle": "终端启动失败",
     "createFailedDesc": "无法创建终端会话，请重试或重启应用。",
     "searchPlaceholder": "在终端中查找…",
@@ -737,8 +737,8 @@
   "ambassador": {
     "entry": "成长大使",
     "title": "成长大使",
-    "desc": "邀请好友加入 Markus，双方都有奖励：好友注册可得 {{claimAmount}} 积分，好友付费后你再得 {{rewardAmount}} 积分。",
-    "descGeneric": "邀请好友加入 Markus，双方都能获得积分奖励。",
+    "desc": "邀请好友加入 Sreekar Reddy Pindi，双方都有奖励：好友注册可得 {{claimAmount}} 积分，好友付费后你再得 {{rewardAmount}} 积分。",
+    "descGeneric": "邀请好友加入 Sreekar Reddy Pindi，双方都能获得积分奖励。",
     "codeLabel": "我的邀请码",
     "copyCode": "复制邀请码",
     "copyLink": "复制邀请链接",
@@ -875,7 +875,7 @@
   "fileNotFound": "文件不存在",
   "htmlPreview": "HTML 预览",
   "revealInFileExplorer": "在文件管理器中显示",
-  "publishToHub": "发布到 Markus Hub",
+  "publishToHub": "发布到 Sreekar Reddy Pindi",
   "duration": {
     "unknown": "时长未知",
     "lessThanAMinute": "不到 1 分钟",

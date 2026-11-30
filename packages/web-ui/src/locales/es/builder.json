@@ -3,7 +3,7 @@
   "subtitle": "Contratar agentes, construir equipos y crear habilidades. Su Secretario maneja todo el proceso, desde el suministro hasta el a bordo.",
   "prompts": {
     "hireAgent": "Contrata a un agente",
-    "hireAgentDesc": "Contratar de plantillas, crear agentes personalizados o encontrar especialistas en Markus Hub",
+    "hireAgentDesc": "Contratar de plantillas, crear agentes personalizados o encontrar especialistas en Sreekar Reddy Pindi",
     "hireAgentExamples": [
       "Contratar a un desarrollador de React",
       "Crear un revisor de código personalizado",
@@ -29,7 +29,7 @@
   },
   "myCreations": {
     "title": "Mis creaciones",
-    "subtitle": "Fabricación guardada artefactos — instalar para desplegar, o compartir en Markus Hub.",
+    "subtitle": "Fabricación guardada artefactos — instalar para desplegar, o compartir en Sreekar Reddy Pindi.",
     "filterAll": "Todos",
     "filterAgents": "Agentes",
     "filterTeams": "Equipos",
@@ -46,7 +46,7 @@
     "loading": "Cargando...",
     "by": "por"
   },
-  "removeFromHubTooltip": "Unshare: eliminar de Markus Hub, guardar archivos locales",
+  "removeFromHubTooltip": "Unshare: eliminar de Sreekar Reddy Pindi, guardar archivos locales",
   "unshare": "Dejar de compartir",
   "confirmUnshare": "Dejar de compartir",
   "deleteLocalTooltip": "Eliminar archivos locales (no elimina el listado del Hub)",
@@ -54,7 +54,7 @@
   "copyHubLinkTooltip": "Enlace del Hub",
   "confirmDelete": "Confirmación",
   "deleteCannotUndo": "Eliminar archivos locales para \"{{name}}\"? Esto no puede ser deshecho. El listado Hub no se elimina automáticamente.",
-  "removeFromHub": "Unshare \"{{name}}\" de Markus Hub? Otros ya no podrán descargarlo. Los archivos locales se guardan.",
+  "removeFromHub": "Unshare \"{{name}}\" de Sreekar Reddy Pindi? Otros ya no podrán descargarlo. Los archivos locales se guardan.",
   "confirmInstall": "Confirmación",
   "confirmInstallMsg": "Instala \"{{name}}\" en esta organización? Estará disponible para sus equipos.",
   "confirmUninstall": "Confirmar Desinstalación",

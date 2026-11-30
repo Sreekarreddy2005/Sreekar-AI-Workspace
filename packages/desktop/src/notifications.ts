@@ -105,7 +105,7 @@ function handleEvent(event: WSEvent): void {
         if (agentId) params.agentId = agentId;
         if (sessionId) params.sessionId = sessionId;
         showOSNotification(
-          (payload.agentName as string) ?? 'Markus Agent',
+          (payload.agentName as string) ?? 'Sreekar Reddy Pindi Agent',
           ((payload.text as string) ?? '').slice(0, 100),
           {
             openNotifications: true,

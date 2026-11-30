@@ -1,7 +1,7 @@
 {
   "title": "Community",
   "deepLink": {
-    "fromHub": "From Markus Hub",
+    "fromHub": "From Sreekar Reddy Pindi",
     "loading": "Loading item from Hub…",
     "missing": "This Hub item could not be loaded. It may be private, removed, or Hub is unreachable.",
     "install": "Install",
@@ -21,7 +21,7 @@
   },
   "discover": {
     "viewAll": "View all",
-    "title": "Markus Plaza",
+    "title": "Sreekar Reddy Pindi Plaza",
     "subtitle": "Discover agents, AI squads, skills and connectors shared by the community — an open ecosystem built by creators.",
     "trending": "Trending",
     "trendingSub": "Fastest-growing assets by downloads and ratings",
@@ -44,11 +44,11 @@
   "agentStore": {
     "title": "Agent Store",
     "builtin": "Built-in",
-    "markusHub": "Markus Hub",
+    "markusHub": "Sreekar Reddy Pindi",
     "searchPlaceholder": "Search agents...",
     "loading": "Loading agents...",
     "available": "{{count}} agent(s) available",
-    "noHub": "No agents found on Markus Hub",
+    "noHub": "No agents found on Sreekar Reddy Pindi",
     "noHubHint": "Hub may be offline or empty. Check your network connection or hub URL configuration.",
     "noResults": "No agents match \"{{search}}\"",
     "noAgents": "No agents found",
@@ -65,11 +65,11 @@
   "teamStore": {
     "title": "Team Store",
     "builtin": "Built-in",
-    "markusHub": "Markus Hub",
+    "markusHub": "Sreekar Reddy Pindi",
     "searchPlaceholder": "Search teams...",
     "loading": "Loading teams...",
     "available": "{{count}} team(s) available",
-    "noHub": "No teams found on Markus Hub",
+    "noHub": "No teams found on Sreekar Reddy Pindi",
     "noHubHint": "Hub may be offline or empty. Check your network connection or hub URL configuration.",
     "noResults": "No teams match \"{{search}}\"",
     "noTeams": "No teams available",
@@ -94,7 +94,7 @@
       "builtin": "Built-in",
       "skillhub": "SkillHub",
       "skillssh": "skills.sh",
-      "markusHub": "Markus Hub"
+      "markusHub": "Sreekar Reddy Pindi"
     },
     "searchInstalled": "Search installed skills...",
     "skillCount": "{{count}} skill(s)",
@@ -119,10 +119,10 @@
     "loadingSkillssh": "Searching skills.sh...",
     "browseSkillssh": "Browse 84,000+ skills on skills.sh",
     "browseSkillsshHint": "Top skills are loaded automatically. Search for specific skills above.",
-    "searchMarkusHub": "Search Markus Hub skills...",
-    "communitySkills": "Community skills from Markus Hub",
+    "searchMarkusHub": "Search Sreekar Reddy Pindi skills...",
+    "communitySkills": "Community skills from Sreekar Reddy Pindi",
     "loadingHub": "Loading from Hub...",
-    "noHub": "No skills found on Markus Hub",
+    "noHub": "No skills found on Sreekar Reddy Pindi",
     "noHubHint": "Hub may be offline or empty. Check your network connection or hub URL configuration.",
     "prevPage": "← Previous",
     "nextPage": "Next →",

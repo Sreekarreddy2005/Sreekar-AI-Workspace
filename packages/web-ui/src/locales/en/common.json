@@ -233,7 +233,7 @@
   "browserHistoryClear": "Clear all history",
   "browserHistoryKeyboardHint": "↑↓ or Ctrl+N/P to select · Enter to open",
   "signOutConfirmTitle": "Log out?",
-  "signOutConfirmMessage": "You will need to sign in again to continue using Markus.",
+  "signOutConfirmMessage": "You will need to sign in again to continue using Sreekar Reddy Pindi.",
   "confirmDelete": "Confirm Delete",
   "userPlaceholder": "User",
   "profile": {
@@ -616,25 +616,25 @@
     "goToSettings": "Go to Settings"
   },
   "lanNotice": {
-    "message": "Reachable on your local network ({{host}}). Other devices on this network can open Markus — login is still required.",
+    "message": "Reachable on your local network ({{host}}). Other devices on this network can open Sreekar Reddy Pindi — login is still required.",
     "goToSettings": "Network settings"
   },
   "license": {
     "upgradeLicense": "Upgrade"
   },
   "credits": {
-    "notificationTitle": "Markus Cloud AI Credits Exhausted",
+    "notificationTitle": "Sreekar Reddy Pindi Cloud AI Credits Exhausted",
     "notificationBody": "Your credits have been exhausted and AI service is temporarily unavailable. Please top up or upgrade your subscription plan in Settings.",
     "dialogTitle": "Credits Exhausted",
-    "dialogDesc": "Your Markus Cloud AI credits have been exhausted. You can top up credits or configure other model providers to continue.",
+    "dialogDesc": "Your Sreekar Reddy Pindi Cloud AI credits have been exhausted. You can top up credits or configure other model providers to continue.",
     "configureModels": "Configure Models",
     "topUp": "Top Up",
     "dontRemind": "Don't remind me again"
   },
   "templateUpdates": {
     "notificationTitle": "Built-in skills have updates",
-    "notificationBody_one": "{{count}} installed skill has a newer version from this Markus release. Open Store → Installed to update.",
-    "notificationBody_other": "{{count}} installed skills have newer versions from this Markus release. Open Store → Installed to update.",
+    "notificationBody_one": "{{count}} installed skill has a newer version from this Sreekar Reddy Pindi release. Open Store → Installed to update.",
+    "notificationBody_other": "{{count}} installed skills have newer versions from this Sreekar Reddy Pindi release. Open Store → Installed to update.",
     "actionHint": "View updates"
   },
   "shortcuts": {
@@ -692,8 +692,8 @@
   "addDeliverableToChat": "Add deliverable to chat",
   "addedToChat": "Added to chat",
   "terminal": {
-    "desktopOnlyTitle": "The built-in terminal is only available in Markus Desktop",
-    "desktopOnlyDesc": "You're using the web version (opened in a browser). To use the terminal inside the app, download and open Markus Desktop.",
+    "desktopOnlyTitle": "The built-in terminal is only available in Sreekar Reddy Pindi Desktop",
+    "desktopOnlyDesc": "You're using the web version (opened in a browser). To use the terminal inside the app, download and open Sreekar Reddy Pindi Desktop.",
     "createFailedTitle": "Couldn't start the terminal",
     "createFailedDesc": "The terminal session couldn't be created. Try again or restart the app.",
     "searchPlaceholder": "Find in terminal…",
@@ -737,8 +737,8 @@
   "ambassador": {
     "entry": "Growth Ambassador",
     "title": "Growth Ambassador",
-    "desc": "Invite friends to Markus — you both get credits: {{claimAmount}} credits when they join, and {{rewardAmount}} more after they subscribe.",
-    "descGeneric": "Invite friends to Markus and you both earn credit rewards.",
+    "desc": "Invite friends to Sreekar Reddy Pindi — you both get credits: {{claimAmount}} credits when they join, and {{rewardAmount}} more after they subscribe.",
+    "descGeneric": "Invite friends to Sreekar Reddy Pindi and you both earn credit rewards.",
     "codeLabel": "Your invite code",
     "copyCode": "Copy code",
     "copyLink": "Copy invite link",
@@ -875,7 +875,7 @@
   "fileNotFound": "File not found",
   "htmlPreview": "HTML preview",
   "revealInFileExplorer": "Reveal in file explorer",
-  "publishToHub": "Publish to Markus Hub",
+  "publishToHub": "Publish to Sreekar Reddy Pindi",
   "duration": {
     "unknown": "Unknown duration",
     "lessThanAMinute": "Less than a minute",

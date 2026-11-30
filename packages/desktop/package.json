@@ -2,13 +2,13 @@
   "name": "@markus/desktop",
   "private": true,
   "license": "Apache-2.0",
-  "productName": "Markus",
+  "productName": "Sreekar Reddy Pindi",
   "author": {
-    "name": "Markus Global",
-    "email": "team@markus.global"
+    "name": "Sreekar Reddy Pindi",
+    "url": "https://github.com/Sreekarreddy2005"
   },
-  "homepage": "https://www.markus.global",
-  "description": "Markus Desktop App — Electron wrapper for the AI Digital Workforce Platform",
+  "homepage": "https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace",
+  "description": "Sreekar Reddy Pindi Desktop App — Electron wrapper for the AI Digital Workforce Platform",
   "type": "module",
   "main": "dist/main.js",
   "scripts": {

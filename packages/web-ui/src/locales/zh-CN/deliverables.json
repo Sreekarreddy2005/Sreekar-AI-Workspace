@@ -160,10 +160,10 @@
     "addToConversation": "添加到对话"
   },
   "share": {
-    "title": "分享到 Markus Hub",
-    "needHubLogin": "需登录 Markus Hub 账号后才能分享产出物。",
+    "title": "分享到 Sreekar Reddy Pindi",
+    "needHubLogin": "需登录 Sreekar Reddy Pindi 账号后才能分享产出物。",
     "loggingIn": "正在打开登录…",
-    "loginHub": "登录 Markus Hub 账号",
+    "loginHub": "登录 Sreekar Reddy Pindi 账号",
     "loginHint": "解锁后将支持一键公开/链接分享产出物。",
     "visibility": "可见性",
     "public": "公开（所有人可见 + 搜索引擎）",
@@ -193,7 +193,7 @@
     "hubRequestFailed": "Hub 请求失败 (HTTP {{status}}): {{message}}",
     "formatUnsupported": "分享仅支持 {{formats}} 格式",
     "rejectedFallback": "分享被拒绝",
-    "notLoggedIntoHub": "需要登录 Markus Hub 账号后才能分享产出物。"
+    "notLoggedIntoHub": "需要登录 Sreekar Reddy Pindi 账号后才能分享产出物。"
   },
   "time": {
     "justNow": "刚刚",

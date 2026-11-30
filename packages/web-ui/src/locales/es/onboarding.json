@@ -1,8 +1,8 @@
 {
   "welcome": {
-    "title": "Bienvenido a Markus",
+    "title": "Bienvenido a Sreekar Reddy Pindi",
     "subtitle": "Su fuerza de trabajo AI, listo en minutos",
-    "description": "Markus te permite construir y correr <strong>autónomos equipos de agentes de inteligencia</strong> que colaboran, aprenden y dan resultados todo el tiempo. Vamos a ponerte en unos pasos rápidos.."
+    "description": "Sreekar Reddy Pindi te permite construir y correr <strong>autónomos equipos de agentes de inteligencia</strong> que colaboran, aprenden y dan resultados todo el tiempo. Vamos a ponerte en unos pasos rápidos.."
   },
   "theme": {
     "title": "Elija su tema",
@@ -46,7 +46,7 @@
   "search": {
     "title": "Web Search (Optional))",
     "subtitle": "Dar a los agentes la capacidad de buscar la web",
-    "description": "Configure Markus hospedaje búsqueda o al menos una clave API de búsqueda para que los agentes puedan encontrar información en tiempo real.",
+    "description": "Configure Sreekar Reddy Pindi hospedaje búsqueda o al menos una clave API de búsqueda para que los agentes puedan encontrar información en tiempo real.",
     "serper": "Serpiente (Google)",
     "tavily": "Tavily",
     "bing": "Bing Web Search",
@@ -98,11 +98,11 @@
     "builderDesc": "Contratar nuevos agentes de plantillas o crear roles personalizados",
     "settings": "Configuración",
     "settingsDesc": "Gestionar proveedores, integraciones y gobernanza de LLM",
-    "telemetry": "Compartir datos de uso anónimo para ayudar a mejorar Markus",
+    "telemetry": "Compartir datos de uso anónimo para ayudar a mejorar Sreekar Reddy Pindi",
     "telemetryNote": "No se recopila ningún código, avisos o datos personales. Puedes cambiar esto en Ajustes en cualquier momento."
   },
   "usageType": {
-    "title": "¿Cómo utilizará Markus?",
+    "title": "¿Cómo utilizará Sreekar Reddy Pindi?",
     "subtitle": "Esto nos ayuda a adaptar tu experiencia.",
     "personal": "Personal",
     "personalDesc": "Uso individual con sus propios agentes AI.",

@@ -3,7 +3,7 @@
   "subtitle": "Hire agents, build teams, and create skills. Your Secretary handles the entire process — from sourcing to onboarding.",
   "prompts": {
     "hireAgent": "Hire an Agent",
-    "hireAgentDesc": "Hire from templates, create custom agents, or find specialists on Markus Hub",
+    "hireAgentDesc": "Hire from templates, create custom agents, or find specialists on Sreekar Reddy Pindi",
     "hireAgentExamples": [
       "Hire a senior React developer",
       "Create a custom code reviewer",
@@ -29,7 +29,7 @@
   },
   "myCreations": {
     "title": "My Creations",
-    "subtitle": "Saved builder artifacts — install to deploy, or share to Markus Hub.",
+    "subtitle": "Saved builder artifacts — install to deploy, or share to Sreekar Reddy Pindi.",
     "filterAll": "All",
     "filterAgents": "Agents",
     "filterTeams": "Teams",
@@ -46,7 +46,7 @@
     "loading": "Loading...",
     "by": "by"
   },
-  "removeFromHubTooltip": "Unshare: remove from Markus Hub, keep local files",
+  "removeFromHubTooltip": "Unshare: remove from Sreekar Reddy Pindi, keep local files",
   "unshare": "Unshare",
   "confirmUnshare": "Unshare",
   "deleteLocalTooltip": "Delete local files (does not remove the Hub listing)",
@@ -54,7 +54,7 @@
   "copyHubLinkTooltip": "Copy Hub link",
   "confirmDelete": "Confirm Delete",
   "deleteCannotUndo": "Delete local files for \"{{name}}\"? This cannot be undone. The Hub listing is not removed automatically.",
-  "removeFromHub": "Unshare \"{{name}}\" from Markus Hub? Others will no longer be able to download it. Local files are kept.",
+  "removeFromHub": "Unshare \"{{name}}\" from Sreekar Reddy Pindi? Others will no longer be able to download it. Local files are kept.",
   "confirmInstall": "Confirm Install",
   "confirmInstallMsg": "Install \"{{name}}\" into this organization? It will become available for your teams.",
   "confirmUninstall": "Confirm Uninstall",

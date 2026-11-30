@@ -160,10 +160,10 @@
     "addToConversation": "Add to conversation"
   },
   "share": {
-    "title": "Share to Markus Hub",
-    "needHubLogin": "You need to sign in to your Markus Hub account to share this deliverable.",
+    "title": "Share to Sreekar Reddy Pindi",
+    "needHubLogin": "You need to sign in to your Sreekar Reddy Pindi account to share this deliverable.",
     "loggingIn": "Opening sign-in…",
-    "loginHub": "Sign in to Markus Hub",
+    "loginHub": "Sign in to Sreekar Reddy Pindi",
     "loginHint": "Unlock one-click public / link sharing for your deliverables.",
     "visibility": "Visibility",
     "public": "Public (visible to everyone + search engines)",
@@ -193,7 +193,7 @@
     "hubRequestFailed": "Hub request failed (HTTP {{status}}): {{message}}",
     "formatUnsupported": "Sharing supports only {{formats}}",
     "rejectedFallback": "Sharing was rejected",
-    "notLoggedIntoHub": "Sign in to your Markus Hub account before sharing deliverables."
+    "notLoggedIntoHub": "Sign in to your Sreekar Reddy Pindi account before sharing deliverables."
   },
   "time": {
     "justNow": "just now",

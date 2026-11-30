@@ -678,7 +678,7 @@ export function SkillStore({ highlightItemId, onHighlightDone }: { highlightItem
                   <section>
                     <div className="mb-3">
                       <h3 className="section-title">{t('tabs.connectors')}</h3>
-                      <p className="text-xs text-fg-tertiary mt-0.5">{t('connectorStore.emptyHint', '连接器让智能体接入外部工具与服务 (MCP)')}</p>
+                      <p className="text-xs text-fg-tertiary mt-0.5">{t('connectorStore.emptyHint', 'Connectors let agents access external tools and services (MCP)')}</p>
                     </div>
                     <Masonry columns={3}>
                       {connectorItems.map(item => (

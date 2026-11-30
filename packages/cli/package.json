@@ -1,11 +1,13 @@
 {
   "name": "@markus-global/cli",
-  "description": "Markus — AI Digital Workforce Platform",
+  "description": "Sreekar Reddy Pindi — AI Digital Workforce Platform",
+  "author": "Sreekar Reddy Pindi <https://github.com/Sreekarreddy2005>",
+  "homepage": "https://medium.com/@sreekarreddypindi",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/markus-global/markus.git"
+    "url": "git+https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace.git"
   },
   "publishConfig": {
     "provenance": true

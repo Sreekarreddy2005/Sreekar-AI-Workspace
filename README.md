@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="logo.png" width="150" alt="Markus" />
+  <img src="logo.png" width="150" alt="Sreekar Reddy Pindi" />
 </p>
 
-<h1 align="center">Markus</h1>
+<h1 align="center">Sreekar Reddy Pindi</h1>
 
 <p align="center">
   <strong>An open-source AI workforce you run yourself.</strong><br />
@@ -10,26 +10,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/markus-global/markus/actions/workflows/ci.yml">
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/markus-global/markus/ci.yml?branch=main&label=CI" alt="CI status" />
   </a>
-  <a href="https://github.com/markus-global/markus/releases">
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/releases">
     <img src="https://img.shields.io/github/v/release/markus-global/markus?label=stable" alt="Latest stable version" />
   </a>
-  <a href="https://github.com/markus-global/markus/stargazers">
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/stargazers">
     <img src="https://img.shields.io/github/stars/markus-global/markus?style=flat" alt="GitHub stars" />
   </a>
-  <a href="https://github.com/markus-global/markus/blob/main/LICENSE">
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache-2.0" />
   </a>
 </p>
 
 <p align="center">
-  <strong>English</strong> | <a href="README.zh-CN.md">中文</a>
-</p>
-
-<p align="center">
-  <img src="docs/images/dashboard-preview.gif" width="840" alt="The Markus dashboard: agents planning, working, reviewing and delivering" />
+  <img src="docs/images/dashboard-preview.gif" width="840" alt="The Sreekar Reddy Pindi dashboard: agents planning, working, reviewing and delivering" />
 </p>
 
 ---
@@ -43,7 +39,7 @@
 ```
 You     I need a competitive analysis and a go-to-market plan.
 
-Markus  ▸ requirement created
+Sreekar Reddy Pindi  ▸ requirement created
         ▸ team assembled — 3 roles, 3 tasks, 2 dependencies
 
             Research Lead       competitor scan     reviewer: Senior Researcher
@@ -65,7 +61,7 @@ A copilot is brilliant at one task, remembers nothing tomorrow, and grades its o
 work that actually matters — a quarter of research, a product launch, a codebase that grows — is
 not one task.
 
-|                      | A single copilot            | Markus                                          |
+|                      | A single copilot            | Sreekar Reddy Pindi                                          |
 | -------------------- | --------------------------- | ----------------------------------------------- |
 | **Scale**            | One task at a time          | Specialists running in parallel                 |
 | **Memory**           | Gone when the session ends  | Persists, consolidates, and compounds            |
@@ -88,12 +84,12 @@ so there is no Node.js to install, no terminal, and nothing to open afterwards.
 
 | Platform | Installer |
 | --- | --- |
-| **macOS** — Apple Silicon or Intel | `Markus-….dmg` |
-| **Windows** — x64 | `Markus-Setup-….exe` |
-| **Linux** — x64 | `Markus-….AppImage` (also `.deb`, `.tar.gz`) |
+| **macOS** — Apple Silicon or Intel | `Sreekar Reddy Pindi-….dmg` |
+| **Windows** — x64 | `Sreekar Reddy Pindi-Setup-….exe` |
+| **Linux** — x64 | `Sreekar Reddy Pindi-….AppImage` (also `.deb`, `.tar.gz`) |
 
-Download from **[markus.global](https://www.markus.global)** or
-**[GitHub Releases](https://github.com/markus-global/markus/releases/latest)** — the same files
+Download from **[GitHub](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace)** or
+**[GitHub Releases](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/releases/latest)** — the same files
 either way.
 
 Then open the app and give your Secretary something real to do:
@@ -109,7 +105,7 @@ The CLI runs the same thing and serves the UI in your browser at <http://localho
 
 ```bash
 # Linux / macOS — installs a runtime too if Node.js is missing
-curl -fsSL https://markus.global/install.sh | bash && markus start
+curl -fsSL https://raw.githubusercontent.com/Sreekarreddy2005/Sreekar-AI-Workspace/main/scripts/install.sh | bash && markus start
 
 # Anywhere with Node.js 22+
 npm install -g @markus-global/cli && markus start
@@ -135,8 +131,8 @@ No database to install, no cloud account to create: SQLite and the UI ship with 
 
 ## It builds itself
 
-Markus is developed on Markus. The issues, requirements, task assignments, peer reviews and
-release notes in this repository run through a Markus organization — the same product you
+Sreekar Reddy Pindi is developed on Sreekar Reddy Pindi. The issues, requirements, task assignments, peer reviews and
+release notes in this repository run through a Sreekar Reddy Pindi organization — the same product you
 download. Bugs its own agents find get fixed by its own agents and merged by a human.
 
 It is the most honest benchmark we have: if it could not ship itself, you should not trust it to
@@ -163,10 +159,9 @@ The internals are documented properly — start at the **[documentation index](d
 
 ## 💬 Community
 
-- **GitHub Discussions** — questions, show & tell, case studies: <https://github.com/markus-global/markus/discussions>
-- **Blog** — tutorials and product notes: <https://markus.global/blog>
+- **GitHub Discussions** — questions, show & tell, case studies: <https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/discussions>
+- **Blog** — tutorials and product notes: <https://medium.com/@sreekarreddypindi>
 - **Discord** — real-time help with users and contributors — *coming soon*
-- **微信群** — 中文用户交流群，内测与贡献支持（建设中）
 
 All channels follow our [Code of Conduct](CODE_OF_CONDUCT.md). Community details are in
 [docs/guides/community.md](docs/guides/community.md).
@@ -183,22 +178,22 @@ pnpm typecheck    # TypeScript, all packages
 pnpm lint         # ESLint
 ```
 
-- [Good first issues](https://github.com/markus-global/markus/labels/good%20first%20issue) — small, well-scoped, mentored
-- [Help wanted](https://github.com/markus-global/markus/labels/help%20wanted) — things the community needs
-- [Bug reports](https://github.com/markus-global/markus/issues) — with a repro, ideally
+- [Good first issues](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/labels/good%20first%20issue) — small, well-scoped, mentored
+- [Help wanted](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/labels/help%20wanted) — things the community needs
+- [Bug reports](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/issues) — with a repro, ideally
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow.
 
-Markus is **pre-1.0** and moving quickly, so minor releases can contain breaking changes — the
+Sreekar Reddy Pindi is **pre-1.0** and moving quickly, so minor releases can contain breaking changes — the
 current stable version is always on
-[GitHub Releases](https://github.com/markus-global/markus/releases/latest). That is precisely why
+[GitHub Releases](https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/releases/latest). That is precisely why
 feedback, issues and pull requests are most valuable right now.
 
 ---
 
 ## License
 
-Markus is dual-licensed:
+Sreekar Reddy Pindi is dual-licensed:
 
 - **Open source** — [Apache-2.0](LICENSE). Use it, modify it, self-host it, ship it commercially.
 - **Commercial** — [available](LICENSE-COMMERCIAL.md) for teams that need support, indemnification, OEM embedding or custom terms.
@@ -208,12 +203,12 @@ Skills shared through the Hub keep their own licenses (usually MIT).
 ---
 
 <p align="center">
-  <a href="https://www.markus.global">Website</a> ·
-  <a href="https://markus.global/blog">Blog</a> ·
-  <a href="https://github.com/markus-global/markus/discussions">Discussions</a> ·
-  <a href="https://github.com/markus-global/markus/issues">Issues</a>
+  <a href="https://github.com/Sreekarreddy2005">GitHub</a> ·
+  <a href="https://medium.com/@sreekarreddypindi">Blog</a> ·
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/discussions">Discussions</a> ·
+  <a href="https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace/issues">Issues</a>
 </p>
 
 <p align="center">
-  <sub>Markus — where AI agents work as a team</sub>
+  <sub>Sreekar Reddy Pindi — where AI agents work as a team</sub>
 </p>

@@ -28,7 +28,7 @@ const SRC = join(__dirname, '..');
 const CJK = /[\u4e00-\u9fff\u3400-\u4dbf]/;
 
 /** Brand names / product terms that are identical in every language. */
-const BRAND_PHRASES = new Set(['Markus Cloud AI']);
+const BRAND_PHRASES = new Set(['Markus Cloud AI', 'Sreekar Reddy Pindi', 'Sreekar Reddy Pindi Cloud AI']);
 
 function walk(dir: string, out: string[] = []): string[] {
   for (const entry of readdirSync(dir)) {

@@ -1,8 +1,8 @@
 {
   "welcome": {
-    "title": "欢迎使用 Markus",
+    "title": "欢迎使用 Sreekar Reddy Pindi",
     "subtitle": "几分钟内就绪的 AI 团队",
-    "description": "Markus 帮你构建和运行<strong>自主协作的 AI 智能体团队</strong>，它们能协同工作、持续学习，并全天候交付成果。接下来几步快速完成初始设置。"
+    "description": "Sreekar Reddy Pindi 帮你构建和运行<strong>自主协作的 AI 智能体团队</strong>，它们能协同工作、持续学习，并全天候交付成果。接下来几步快速完成初始设置。"
   },
   "theme": {
     "title": "选择主题",
@@ -46,7 +46,7 @@
   "search": {
     "title": "网络搜索（可选）",
     "subtitle": "赋予智能体搜索网络的能力",
-    "description": "启用 Markus 托管搜索，或配置至少一个搜索 API 密钥，让智能体能够获取实时信息。",
+    "description": "启用 Sreekar Reddy Pindi 托管搜索，或配置至少一个搜索 API 密钥，让智能体能够获取实时信息。",
     "serper": "Serper (Google)",
     "tavily": "Tavily",
     "bing": "Bing 网页搜索",
@@ -98,11 +98,11 @@
     "builderDesc": "从模板招聘新智能体或自定义角色",
     "settings": "设置",
     "settingsDesc": "管理 LLM 提供商、集成与治理",
-    "telemetry": "分享匿名使用数据以帮助改进 Markus",
+    "telemetry": "分享匿名使用数据以帮助改进 Sreekar Reddy Pindi",
     "telemetryNote": "不会收集任何代码、提示词或个人数据。你可以随时在设置中更改此选项。"
   },
   "usageType": {
-    "title": "你将如何使用 Markus？",
+    "title": "你将如何使用 Sreekar Reddy Pindi？",
     "subtitle": "这有助于我们为你定制体验。",
     "personal": "个人使用",
     "personalDesc": "使用你自己的 AI 智能体。",

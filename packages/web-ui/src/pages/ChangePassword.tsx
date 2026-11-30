@@ -36,8 +36,8 @@ export function ChangePassword({ onComplete, isFirstTime }: Props) {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-950/50 via-transparent to-transparent" />
       <div className="w-full max-w-sm relative z-10">
         <div className="text-center mb-8">
-          <img src="/logo.png" alt="Markus" className="w-14 h-14 mx-auto mb-3 rounded-xl shadow-lg shadow-black/40" />
-          <div className="text-2xl font-extrabold tracking-tight text-fg-primary mb-1">Markus</div>
+          <img src="/logo.png" alt="Sreekar Reddy Pindi" className="w-14 h-14 mx-auto mb-3 rounded-xl shadow-lg shadow-black/40" />
+          <div className="text-2xl font-extrabold tracking-tight text-fg-primary mb-1">Sreekar Reddy Pindi</div>
           <div className="text-sm text-fg-tertiary">{t('login.subtitle')}</div>
         </div>
 

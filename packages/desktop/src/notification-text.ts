@@ -55,7 +55,7 @@ export function notificationOsText(
 ): { title: string; body: string } {
   const meta = (n?.metadata ?? {}) as Record<string, unknown>;
   const i18n = readNotificationI18n(meta);
-  const rawTitle = typeof n?.title === 'string' ? n.title : 'Markus';
+  const rawTitle = typeof n?.title === 'string' ? n.title : 'Sreekar Reddy Pindi';
   const rawBody = typeof n?.body === 'string' ? n.body : '';
   const title =
     notificationLabel(i18n?.titleKey, locale, resolveNotificationEnumParams(i18n?.titleParams, locale)) ?? rawTitle;

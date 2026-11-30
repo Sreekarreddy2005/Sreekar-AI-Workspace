@@ -19,7 +19,7 @@
     "title": "Cloud AI",
     "personalLimitLabel": "个人积分限额",
     "personalLimit": "组织管理员为您设置了个人积分限额。",
-    "notConnected": "未连接到 Markus Hub",
+    "notConnected": "未连接到 Sreekar Reddy Pindi",
     "connect": "连接",
     "bonus": "奖励：{{amount}}",
     "resetsAt": "重置时间 {{date}}",
@@ -27,7 +27,7 @@
     "windowQuota": "5小时窗口：{{amount}} 积分（可升级）",
     "windowUsageLabel": "5小时窗口用量",
     "windowQuotaNone": "5小时窗口：未启用",
-    "rateLimit": "无 Markus 侧请求次数上限；上游模型供应商仍可能限流"
+    "rateLimit": "无 Sreekar Reddy Pindi 侧请求次数上限；上游模型供应商仍可能限流"
   },
   "agents": {
     "title": "智能体排名",
@@ -68,7 +68,7 @@
     "creditsChart": "积分",
     "tokensChart": "Tokens",
     "max": "最大",
-    "noData": "暂无用量数据。连接 Markus Hub 查看趋势。",
+    "noData": "暂无用量数据。连接 Sreekar Reddy Pindi 查看趋势。",
     "models": "模型"
   },
   "history": {

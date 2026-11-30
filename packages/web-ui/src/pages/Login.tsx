@@ -197,8 +197,8 @@ export function Login({ onLogin, hasOwner }: HubLoginProps) {
 
       <div className="w-full max-w-[26rem] relative z-10 flex-1 flex flex-col justify-center">
         <div className="text-center mb-8">
-          <img src="/logo.png" alt="Markus" className="w-16 h-16 mx-auto mb-4 rounded-2xl shadow-xl shadow-brand-900/20 ring-1 ring-border-default/40" />
-          <div className="text-[1.75rem] leading-none font-extrabold tracking-tight text-fg-primary mb-2">Markus</div>
+          <img src="/logo.png" alt="Sreekar Reddy Pindi" className="w-16 h-16 mx-auto mb-4 rounded-2xl shadow-xl shadow-brand-900/20 ring-1 ring-border-default/40" />
+          <div className="text-[1.75rem] leading-none font-extrabold tracking-tight text-fg-primary mb-2">Sreekar Reddy Pindi</div>
           <div className="text-sm text-fg-tertiary">{subtitle}</div>
         </div>
 
@@ -342,8 +342,8 @@ export function Login({ onLogin, hasOwner }: HubLoginProps) {
 
       {/* Footer */}
       <div className="relative z-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 py-6 text-[11px] text-fg-tertiary">
-        <a href="https://markus.global" target="_blank" rel="noopener noreferrer" className="hover:text-fg-secondary transition-colors">markus.global</a>
-        <a href="mailto:business@markus.global" className="hover:text-fg-secondary transition-colors">{t('login.contactSales')}</a>
+        <a href="https://github.com/Sreekarreddy2005" target="_blank" rel="noopener noreferrer" className="hover:text-fg-secondary transition-colors">GitHub</a>
+        <a href="https://medium.com/@sreekarreddypindi" target="_blank" rel="noopener noreferrer" className="hover:text-fg-secondary transition-colors">Blog</a>
       </div>
     </div>
   );
@@ -390,8 +390,8 @@ export function InviteSetup({ token, onComplete }: { token: string; onComplete: 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-950/50 via-transparent to-transparent" />
       <div className="w-full max-w-sm relative z-10">
         <div className="text-center mb-8">
-          <img src="/logo.png" alt="Markus" className="w-14 h-14 mx-auto mb-3 rounded-xl shadow-lg shadow-black/40" />
-          <div className="text-2xl font-extrabold tracking-tight text-fg-primary mb-1">Markus</div>
+          <img src="/logo.png" alt="Sreekar Reddy Pindi" className="w-14 h-14 mx-auto mb-3 rounded-xl shadow-lg shadow-black/40" />
+          <div className="text-2xl font-extrabold tracking-tight text-fg-primary mb-1">Sreekar Reddy Pindi</div>
           <div className="text-sm text-fg-tertiary">{t('invite.subtitle')}</div>
         </div>
 

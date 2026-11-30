@@ -15,7 +15,7 @@ import { ensureWindowsShortcuts } from './windows-shortcuts.js';
 import { setAppQuitting } from './app-lifecycle.js';
 import { decideBackendAction } from './version-compare.js';
 
-app.setName('Markus');
+app.setName('Sreekar Reddy Pindi');
 
 const IS_MAS = process.env['MARKUS_MAS'] === 'true';
 

@@ -225,7 +225,7 @@
   "browserGuestDevTools": "Inspeccione esta página (invitado DevTools)",
   "browserUrlPlaceholder": "URL o ruta de archivo local",
   "signOutConfirmTitle": "A ver.?",
-  "signOutConfirmMessage": "Usted tendrá que firmar de nuevo para continuar utilizando Markus.",
+  "signOutConfirmMessage": "Usted tendrá que firmar de nuevo para continuar utilizando Sreekar Reddy Pindi.",
   "confirmDelete": "Confirmación",
   "userPlaceholder": "Usuario",
   "profile": {
@@ -608,25 +608,25 @@
     "goToSettings": "Ir a Ajustes"
   },
   "lanNotice": {
-    "message": "Accesible en tu red local ({{host}}). Otros dispositivos de la red pueden abrir Markus — sigue siendo necesario iniciar sesión.",
+    "message": "Accesible en tu red local ({{host}}). Otros dispositivos de la red pueden abrir Sreekar Reddy Pindi — sigue siendo necesario iniciar sesión.",
     "goToSettings": "Ajustes de red"
   },
   "license": {
     "upgradeLicense": "Actualización"
   },
   "credits": {
-    "notificationTitle": "Markus Cloud AI Credits Exhausted",
+    "notificationTitle": "Sreekar Reddy Pindi Cloud AI Credits Exhausted",
     "notificationBody": "Sus créditos han sido agotados y el servicio AI no está disponible temporalmente. Por favor, subir o actualizar su plan de suscripción en Ajustes.",
     "dialogTitle": "Créditos agotados",
-    "dialogDesc": "Sus créditos Markus Cloud AI han sido agotados. Puede obtener créditos o configurar otros proveedores de modelos para continuar.",
+    "dialogDesc": "Sus créditos Sreekar Reddy Pindi Cloud AI han sido agotados. Puede obtener créditos o configurar otros proveedores de modelos para continuar.",
     "configureModels": "Modelos de configuración",
     "topUp": "Arriba",
     "dontRemind": "No me vuelvas a recordar."
   },
   "templateUpdates": {
     "notificationTitle": "Las habilidades incorporadas tienen actualizaciones",
-    "notificationBody_one": "{{count}} La habilidad instalada tiene una versión más nueva de esta versión de Markus. Abrir tienda → Instalado para actualizar.",
-    "notificationBody_other": "{{count}} Las habilidades instaladas tienen versiones más nuevas de esta versión de Markus. Abrir tienda → Instalado para actualizar.",
+    "notificationBody_one": "{{count}} La habilidad instalada tiene una versión más nueva de esta versión de Sreekar Reddy Pindi. Abrir tienda → Instalado para actualizar.",
+    "notificationBody_other": "{{count}} Las habilidades instaladas tienen versiones más nuevas de esta versión de Sreekar Reddy Pindi. Abrir tienda → Instalado para actualizar.",
     "actionHint": "Ver actualizaciones"
   },
   "shortcuts": {
@@ -692,8 +692,8 @@
   "addDeliverableToChat": "Añadir entrega al chat",
   "addedToChat": "Añadido al chat",
   "terminal": {
-    "desktopOnlyTitle": "La terminal integrada solo está disponible en Markus Desktop",
-    "desktopOnlyDesc": "Estás usando la versión web (abierta en el navegador). Para usar la terminal dentro de la app, descarga y abre Markus Desktop.",
+    "desktopOnlyTitle": "La terminal integrada solo está disponible en Sreekar Reddy Pindi Desktop",
+    "desktopOnlyDesc": "Estás usando la versión web (abierta en el navegador). Para usar la terminal dentro de la app, descarga y abre Sreekar Reddy Pindi Desktop.",
     "createFailedTitle": "No se pudo iniciar la terminal",
     "createFailedDesc": "No se pudo crear la sesión de terminal. Inténtalo de nuevo o reinicia la app.",
     "searchPlaceholder": "Buscar en la terminal…",
@@ -737,8 +737,8 @@
   "ambassador": {
     "entry": "Embajador",
     "title": "Embajador de crecimiento",
-    "desc": "Invita a tus amigos a Markus: ambos ganáis créditos: {{claimAmount}} al registrarse y {{rewardAmount}} más cuando se suscriban.",
-    "descGeneric": "Invita a tus amigos a Markus y ambos ganáis créditos.",
+    "desc": "Invita a tus amigos a Sreekar Reddy Pindi: ambos ganáis créditos: {{claimAmount}} al registrarse y {{rewardAmount}} más cuando se suscriban.",
+    "descGeneric": "Invita a tus amigos a Sreekar Reddy Pindi y ambos ganáis créditos.",
     "codeLabel": "Tu código de invitación",
     "copyCode": "Copiar código",
     "copyLink": "Copiar enlace",
@@ -875,7 +875,7 @@
   "fileNotFound": "Archivo no encontrado",
   "htmlPreview": "Vista previa HTML",
   "revealInFileExplorer": "Mostrar en el explorador de archivos",
-  "publishToHub": "Publicar en Markus Hub",
+  "publishToHub": "Publicar en Sreekar Reddy Pindi",
   "duration": {
     "unknown": "Duración desconocida",
     "lessThanAMinute": "Menos de un minuto",

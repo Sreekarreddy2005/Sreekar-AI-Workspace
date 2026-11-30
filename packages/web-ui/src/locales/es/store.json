@@ -1,7 +1,7 @@
 {
   "title": "Comunidad",
   "deepLink": {
-    "fromHub": "De Markus Hub",
+    "fromHub": "De Sreekar Reddy Pindi",
     "loading": "Cargando artículo del Hub…",
     "missing": "Este artículo del Hub no se podía cargar. Puede ser privado, eliminado, o Hub no es accesible.",
     "install": "Instala",
@@ -21,7 +21,7 @@
   },
   "discover": {
     "viewAll": "Ver todo",
-    "title": "Markus Plaza",
+    "title": "Sreekar Reddy Pindi Plaza",
     "subtitle": "Descubre agentes, escuadrones de IA, habilidades y conectores compartidos por la comunidad, un ecosistema abierto construido por creadores.",
     "trending": "Tendencia",
     "trendingSub": "activos de crecimiento más rápido por descargas y clasificaciones",
@@ -44,11 +44,11 @@
   "agentStore": {
     "title": "Agente Store",
     "builtin": "Incorporado",
-    "markusHub": "Markus Hub",
+    "markusHub": "Sreekar Reddy Pindi",
     "searchPlaceholder": "Agentes de búsqueda...",
     "loading": "Cargando agentes...",
     "available": "{{count}} agentes disponibles",
-    "noHub": "No hay agentes encontrados en Markus Hub",
+    "noHub": "No hay agentes encontrados en Sreekar Reddy Pindi",
     "noHubHint": "Hub puede estar fuera de línea o vacío. Compruebe su conexión de red o configuración de URL de hub.",
     "noResults": "No hay coincidencia de agentes \"{{search}}\"",
     "noAgents": "No hay agentes encontrados",
@@ -65,11 +65,11 @@
   "teamStore": {
     "title": "Team Store",
     "builtin": "Incorporado",
-    "markusHub": "Markus Hub",
+    "markusHub": "Sreekar Reddy Pindi",
     "searchPlaceholder": "Equipos de búsqueda...",
     "loading": "Equipos de carga...",
     "available": "{{count}} equipo(s) disponible",
-    "noHub": "No se encontraron equipos en Markus Hub",
+    "noHub": "No se encontraron equipos en Sreekar Reddy Pindi",
     "noHubHint": "Hub puede estar fuera de línea o vacío. Compruebe su conexión de red o configuración de URL de hub.",
     "noResults": "No hay coincidencias de equipos \"{{search}}\"",
     "noTeams": "No hay equipos disponibles",
@@ -94,7 +94,7 @@
       "builtin": "Incorporado",
       "skillhub": "SkillHub",
       "skillssh": "habilidades.sh",
-      "markusHub": "Markus Hub"
+      "markusHub": "Sreekar Reddy Pindi"
     },
     "searchInstalled": "Buscar habilidades instaladas...",
     "skillCount": "{{count}} habilidad(s))",
@@ -119,10 +119,10 @@
     "loadingSkillssh": "Búsqueda de habilidades.sh...",
     "browseSkillssh": "Examine 84.000 habilidades más en habilidades.sh",
     "browseSkillsshHint": "Las mejores habilidades se cargan automáticamente. Búsqueda de habilidades específicas arriba.",
-    "searchMarkusHub": "Buscar habilidades de Markus Hub...",
-    "communitySkills": "Destrezas comunitarias de Markus Hub",
+    "searchMarkusHub": "Buscar habilidades de Sreekar Reddy Pindi...",
+    "communitySkills": "Destrezas comunitarias de Sreekar Reddy Pindi",
     "loadingHub": "Carga del Hub...",
-    "noHub": "No hay habilidades encontradas en Markus Hub",
+    "noHub": "No hay habilidades encontradas en Sreekar Reddy Pindi",
     "noHubHint": "Hub puede estar fuera de línea o vacío. Compruebe su conexión de red o configuración de URL de hub.",
     "prevPage": "← Anterior",
     "nextPage": "Siguiente →",

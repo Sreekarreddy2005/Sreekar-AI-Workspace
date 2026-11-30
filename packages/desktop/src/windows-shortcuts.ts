@@ -20,7 +20,7 @@ export async function ensureWindowsShortcuts(): Promise<void> {
   const exePath = process.execPath;
   if (!exePath || !existsSync(exePath)) return;
 
-  const name = 'Markus';
+  const name = 'Sreekar Reddy Pindi';
   const marker = join(app.getPath('userData'), `.shortcuts-${app.getVersion()}`);
 
   const checkPs = `

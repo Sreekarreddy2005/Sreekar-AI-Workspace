@@ -14,7 +14,7 @@ export function setupTray(backendUrl: string): void {
   }
 
   tray = new Tray(icon);
-  tray.setToolTip('Markus');
+  tray.setToolTip('Sreekar Reddy Pindi');
 
   const isZh = app.getLocale().startsWith('zh');
   const contextMenu = Menu.buildFromTemplate([
@@ -28,7 +28,7 @@ export function setupTray(backendUrl: string): void {
     },
     { type: 'separator' },
     {
-      label: isZh ? '退出 Markus' : 'Quit Markus',
+      label: isZh ? '退出 Sreekar Reddy Pindi' : 'Quit Sreekar Reddy Pindi',
       click: () => app.quit(),
     },
   ]);

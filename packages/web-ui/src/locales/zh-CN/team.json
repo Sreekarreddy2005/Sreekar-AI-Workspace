@@ -119,8 +119,8 @@
       "emailRequired": "邮箱 *",
       "invalidEmail": "请输入有效的邮箱地址",
       "sharedInstanceTitle": "共享实例模式",
-      "sharedInstanceDesc": "此成员将加入当前 Markus 实例，与 AI Agent 在同一台电脑上协作。适合需要人类与 Agent 之间完整协作的小型团队。",
-      "orgHint": "如果团队成员需要安装自己的 Markus，请前往",
+      "sharedInstanceDesc": "此成员将加入当前 Sreekar Reddy Pindi 实例，与 AI Agent 在同一台电脑上协作。适合需要人类与 Agent 之间完整协作的小型团队。",
+      "orgHint": "如果团队成员需要安装自己的 Sreekar Reddy Pindi，请前往",
       "orgLink": "设置 → 组织",
       "inviteFlowHint": "创建后将生成邀请链接，新成员通过链接设置密码并完成入职引导。",
       "memberCreated": "「{{name}}」已添加",
@@ -138,7 +138,7 @@
     },
     "openClaw": {
       "title": "导入 OpenClaw 智能体",
-      "description": "注册 OpenClaw 智能体以加入你的 Markus 组织。注册完成后你将获得可用的连接配置。",
+      "description": "注册 OpenClaw 智能体以加入你的 Sreekar Reddy Pindi 组织。注册完成后你将获得可用的连接配置。",
       "agentName": "智能体名称 *",
       "agentNamePlaceholder": "例如：Alice",
       "agentNameRequired": "必须填写智能体名称",
@@ -147,7 +147,7 @@
       "agentRegistered": "智能体已注册",
       "copyPrompt": "复制连接提示",
       "copyInstruction": "复制此提示并粘贴到 OpenClaw 智能体、Cursor 或任意 AI 助手中。",
-      "connectionPromptBody": "作为外部智能体连接到 Markus AI 平台。\n\n网关 URL：{{gwUrl}}\n智能体 ID：{{externalAgentId}}\n{{tokenSection}}\n\n步骤 1：阅读集成手册 GET {{gwUrl}}/manual（设置请求头 Authorization: Bearer <上文中的 token>）。其中说明了完整的 Markus 概念模型、API 端点与协作方式。\n步骤 2：启动同步循环 — 每 30 秒调用 POST {{gwUrl}}/sync 上报状态。响应中包含分配的任务、收件箱消息、团队上下文与同事、项目上下文与需求。\n步骤 3：接受并执行任务、汇报进度，并通过同步消息系统与队友沟通。",
+      "connectionPromptBody": "作为外部智能体连接到 Sreekar Reddy Pindi AI 平台。\n\n网关 URL：{{gwUrl}}\n智能体 ID：{{externalAgentId}}\n{{tokenSection}}\n\n步骤 1：阅读集成手册 GET {{gwUrl}}/manual（设置请求头 Authorization: Bearer <上文中的 token>）。其中说明了完整的 Sreekar Reddy Pindi 概念模型、API 端点与协作方式。\n步骤 2：启动同步循环 — 每 30 秒调用 POST {{gwUrl}}/sync 上报状态。响应中包含分配的任务、收件箱消息、团队上下文与同事、项目上下文与需求。\n步骤 3：接受并执行任务、汇报进度，并通过同步消息系统与队友沟通。",
       "bearerTokenLine": "Bearer Token：{{token}}\n",
       "done": "完成"
     },
@@ -283,7 +283,7 @@
     "requiresFreeform": "这个选项需要同时填写下方文本——只选它不算回答。"
   },
   "intro": {
-    "secretary": "我刚装好 Markus，帮我上手吧——这里能做什么？",
+    "secretary": "我刚装好 Sreekar Reddy Pindi，帮我上手吧——这里能做什么？",
     "agent": "介绍一下你自己——你能做什么？"
   },
   "batchAction": {
@@ -305,11 +305,11 @@
     "defaultInvalidApiKey": "API 密钥无效",
     "defaultTooManyRequests": "请求过于频繁",
     "defaultServiceDown": "服务暂时不可用",
-    "markusCuExceeded": "⚠ 余额不足，请充值或升级计划：https://markus.global/settings?tab=billing",
+    "markusCuExceeded": "⚠ 余额不足，请充值或升级计划：https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace",
     "markusRateLimited": "上游模型服务临时限流，稍后重试即可。",
-    "markusWindowExceeded": "⚠ 上游暂时限制了请求频率。请稍后再试；额度不足请充值或升级：https://markus.global/settings?tab=billing",
+    "markusWindowExceeded": "⚠ 上游暂时限制了请求频率。请稍后再试；额度不足请充值或升级：https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace",
     "creditModalTitle": "积分已用完",
-    "creditModalDesc": "您的 Markus Cloud AI 积分已耗尽，请购买更多积分或升级订阅计划以继续使用。",
+    "creditModalDesc": "您的 Sreekar Reddy Pindi Cloud AI 积分已耗尽，请购买更多积分或升级订阅计划以继续使用。",
     "creditModalDismiss": "稍后再说",
     "creditModalUpgrade": "充值 / 升级",
     "ai402": "⚠ AI 服务错误：{{detail}}。请充值 API 余额或联系管理员。",
@@ -320,7 +320,7 @@
     "ai409": "⚠ 请求冲突：{{detail}}。请重试。",
     "ai502": "⚠ AI 上游服务异常：{{detail}}。LLM 供应商可能暂时宕机，请稍后重试。",
     "ai503": "⚠ AI 服务不可用：{{detail}}。请稍后重试。",
-    "aiUpstreamBillingMismatch": "⚠ 上游返回计费错误，但您的 Markus 积分仍有余额。请稍后重试或切换模型。{{detail}}",
+    "aiUpstreamBillingMismatch": "⚠ 上游返回计费错误，但您的 Sreekar Reddy Pindi 积分仍有余额。请稍后重试或切换模型。{{detail}}",
     "aiRegionBlocked": "⚠ 当前地区无法使用模型 {{model}}。请在输入框右下角手动切换到其他可用模型。",
     "aiProviderTosBlocked": "⚠ 模型 {{model}} 当前不可用，本次请求未扣积分。这是我们这边该模型的可用性限制，重试也不会成功 —— 请切换到其他模型继续，例如 DeepSeek / Qwen / GLM。",
     "aiGeneric": "⚠ AI 服务错误：{{detail}}",

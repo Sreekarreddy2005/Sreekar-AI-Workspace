@@ -59,10 +59,10 @@ export async function quickInit(options?: InitOptions) {
   };
 
   console.log(`
-  ┌─────────────────────────────────────┐
-  │         Markus v${APP_VERSION.padEnd(22)}│
-  │   AI Digital Workforce Platform     │
-  └─────────────────────────────────────┘
+  ┌─────────────────────────────────────────┐
+  │   Sreekar Reddy Pindi v${APP_VERSION.padEnd(17)}│
+  │   AI Digital Workforce Platform         │
+  └─────────────────────────────────────────┘
   `);
 
   const configPath = getDefaultConfigPath();

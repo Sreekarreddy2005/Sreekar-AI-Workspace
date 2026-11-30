@@ -19,7 +19,7 @@
     "title": "Cloud AI",
     "personalLimitLabel": "Personal Limit",
     "personalLimit": "Your organization admin has set a personal credit limit for you.",
-    "notConnected": "Not connected to Markus Hub",
+    "notConnected": "Not connected to Sreekar Reddy Pindi",
     "connect": "Connect",
     "bonus": "Bonus: {{amount}}",
     "resetsAt": "Resets {{date}}",
@@ -27,7 +27,7 @@
     "windowQuota": "5h window: {{amount}} CU (upgradable)",
     "windowUsageLabel": "5h window usage",
     "windowQuotaNone": "5h window: not enforced",
-    "rateLimit": "No Markus request-frequency cap; upstream model providers may still rate-limit"
+    "rateLimit": "No Sreekar Reddy Pindi request-frequency cap; upstream model providers may still rate-limit"
   },
   "agents": {
     "title": "Agent Rankings",
@@ -68,7 +68,7 @@
     "creditsChart": "Credits",
     "tokensChart": "Tokens",
     "max": "Max",
-    "noData": "No usage data yet. Connect to Markus Hub to see trends.",
+    "noData": "No usage data yet. Connect to Sreekar Reddy Pindi to see trends.",
     "models": "Models"
   },
   "history": {

@@ -2,7 +2,13 @@
   "name": "markus",
   "private": true,
   "type": "module",
-  "description": "AI Native Digital Employee Platform",
+  "description": "Sreekar Reddy Pindi — AI Native Digital Employee Platform",
+  "author": "Sreekar Reddy Pindi <https://github.com/Sreekarreddy2005>",
+  "homepage": "https://medium.com/@sreekarreddypindi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sreekarreddy2005/Sreekar-AI-Workspace.git"
+  },
   "license": "Apache-2.0",
   "scripts": {
     "build": "pnpm -r build",

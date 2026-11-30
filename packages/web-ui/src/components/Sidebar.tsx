@@ -48,8 +48,8 @@ export function Sidebar({
           title={collapsed ? t('sidebar.expandSidebar') : t('sidebar.collapseSidebar')}
           className="flex items-center gap-2.5 min-w-0 group"
         >
-          <img src="/logo.png" alt="Markus" className="w-8 h-8 rounded-lg shrink-0" />
-          {!collapsed && <span className="text-[15px] font-bold tracking-tight text-fg-primary whitespace-nowrap">Markus</span>}
+          <img src="/logo.png" alt="Sreekar Reddy Pindi" className="w-8 h-8 rounded-lg shrink-0" />
+          {!collapsed && <span className="text-[15px] font-bold tracking-tight text-fg-primary whitespace-nowrap truncate">Sreekar Reddy Pindi</span>}
         </button>
       </div>
       <nav className={`${collapsed ? 'p-1' : 'px-3 py-2'} flex-1 overflow-y-auto scrollbar-thin`}>

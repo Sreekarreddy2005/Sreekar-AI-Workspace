@@ -79,7 +79,7 @@ describe('notificationOsText', () => {
     expect(body).toBe('raw body');
   });
 
-  it('an absent notification yields the Markus placeholder, not a crash', () => {
-    expect(notificationOsText(undefined, 'zh-CN')).toEqual({ title: 'Markus', body: '' });
+  it('an absent notification yields the Sreekar Reddy Pindi placeholder, not a crash', () => {
+    expect(notificationOsText(undefined, 'zh-CN')).toEqual({ title: 'Sreekar Reddy Pindi', body: '' });
   });
 });
