@@ -27,7 +27,7 @@ const log = createLogger('crash-guard');
 // ─── Paths & files ───────────────────────────────────────────────────────────
 
 function getLogDir(): string {
-  return join(homedir(), '.markus', 'logs');
+  return join(homedir(), '.sreekar', 'logs');
 }
 
 function ensureLogDir(): void {

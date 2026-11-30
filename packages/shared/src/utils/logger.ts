@@ -15,7 +15,7 @@ const LOG_LEVELS: Record<LogLevel, number> = {
 // that mock os.homedir() see the mocked path (module-load const would freeze
 // the real home).
 function getLogDir(): string {
-  return join(homedir(), '.markus', 'logs');
+  return join(homedir(), '.sreekar', 'logs');
 }
 
 let runtimeLogStream: ReturnType<typeof createWriteStream> | null = null;

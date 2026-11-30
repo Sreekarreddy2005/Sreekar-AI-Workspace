@@ -20,7 +20,7 @@ interface CacheEntry {
 }
 
 function getCachePath(): string {
-  const dir = join(homedir(), '.markus');
+  const dir = join(homedir(), '.sreekar');
   if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
   return join(dir, '.update-check-cache.json');
 }

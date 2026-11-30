@@ -32,17 +32,17 @@ const MARKUS_HOME_ENV = 'MARKUS_HOME';
  */
 export function markusHome(): string {
   const override = process.env[MARKUS_HOME_ENV]?.trim();
-  return override && override.length > 0 ? override : join(homedir(), '.markus');
+  return override && override.length > 0 ? override : join(homedir(), '.sreekar');
 }
 
-/** Join (without creating) a path under the Markus home directory. */
+/** Join (without creating) a path under the home directory. */
 export function markusPath(...segments: string[]): string {
   return join(markusHome(), ...segments);
 }
 
-/** `~/.markus/markus.json` — the config file (bootstrap + static ops config). */
+/** `~/.sreekar/sreekar.json` — the config file (bootstrap + static ops config). */
 export function markusConfigPath(): string {
-  return markusPath('markus.json');
+  return markusPath('sreekar.json');
 }
 
 /** `~/.markus/.env` — canonical secrets/env file (see `loadEnvFile`). */
